@@ -1,0 +1,16 @@
+# 敏感信息 - 不要提交到Git
+credentials.json
+token.json
+
+# npm依赖
+node_modules/
+
+# 日志
+*.log
+npm-debug.log*
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
